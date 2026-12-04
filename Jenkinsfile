@@ -17,7 +17,7 @@ pipeline {
             steps {
                 echo 'Running: Checkout Repository'
                 git branch: 'main',
-                url: 'https://github.com/ChaimaGharbi/Doker-Jenkins.git'
+                url: 'https://github.com/ChaimaGharbi/jenkins-k8s-pipeline.git'
             }
         }
 
